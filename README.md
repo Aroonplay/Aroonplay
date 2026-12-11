@@ -12,3 +12,10 @@ Estudiante de EDEM. Me interesa la IA aplicada a problemas reales, y la pongo a 
 
 - **Cerebro**: mi segundo cerebro personal sobre Claude Code, con memoria persistente, agentes y automatización para estudio, proyectos y vida diaria.
 - **RANKIA-EIT**: cartera y estrategia de rebalanceo para el Desafío Universitario de Inversión de Rankia, compitiendo por EDEM.
+
+## Con qué trabajo
+
+- **Claude Code** como entorno principal, con agentes y hooks propios.
+- **Obsidian** para las notas, sobre un vault versionado con git.
+- **Node.js y PowerShell** para las herramientas del día a día. Python solo donde ya estaba (RAG, transcripción).
+- **Ollama** para modelos locales cuando el dato no debe salir del equipo.
