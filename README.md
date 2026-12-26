@@ -2,26 +2,41 @@
   <img src="assets/wordmark.svg" width="100%" alt="Aaron, en letras 3D de ASCII" />
 </p>
 
-<p align="center">
-  <img src="assets/portrait.svg" width="100%" alt="Retrato de Aaron en ASCII" />
-</p>
+<img src="assets/portrait.svg" width="300" align="right" alt="Retrato de Aaron en ASCII" />
 
-Estudiante de EDEM. Me interesa la IA aplicada a problemas reales, y la pongo a prueba construyendo mis propias herramientas en vez de solo leer sobre ella.
+## Sobre mí
 
-## En qué estoy ahora
+Estudiante de EDEM. Me interesa la inteligencia artificial aplicada a problemas reales, y la pongo a prueba construyendo mis propias herramientas.
 
-- **Cerebro**: mi segundo cerebro personal sobre Claude Code, con memoria persistente, agentes y automatización para estudio, proyectos y vida diaria.
-- **RANKIA-EIT**: cartera y estrategia de rebalanceo para el Desafío Universitario de Inversión de Rankia, compitiendo por EDEM.
+**Áreas de trabajo**<br />
+Desarrollo web y 3D, aplicaciones con IA y automatización.
 
-## Con qué trabajo
+**Herramientas**<br />
+Claude Code, Node.js, PowerShell, Three.js, Blender y Ollama.
 
-- **Claude Code** como entorno principal, con agentes y hooks propios.
-- **Obsidian** para las notas, sobre un vault versionado con git.
-- **Node.js y PowerShell** para las herramientas del día a día. Python solo donde ya estaba (RAG, transcripción).
-- **Ollama** para modelos locales cuando el dato no debe salir del equipo.
+<br clear="right" />
 
-## Cómo trabajo
+## Proyectos
 
-- Una cosa a la vez y con evidencia: nada se construye sin un dolor real que lo justifique.
-- Todo cambio se verifica antes de darlo por hecho.
-- Los resultados se guardan en markdown plano, versionado y legible sin ninguna herramienta.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/aurea.webp" width="100%" alt="Edificio de Aurea de noche, imagen generada en Blender" />
+      <p>Presentación interactiva de una promoción inmobiliaria ficticia en Valencia, con visita al edificio, selección de vivienda y estudio solar.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/cuchara.webp" width="100%" alt="Pantalla de inicio de Cuchara" />
+      <p>Aplicación que estima calorías y nutrientes a partir de una foto del plato, y propone recetas con lo que hay en la nevera.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/rocket.webp" width="100%" alt="Circuito de aros en el campo 3D de Mi rango" />
+      <p>Entrenador de Rocket League en el navegador, con campo 3D y circuitos de práctica. Proyecto independiente, sin relación con Epic Games ni Psyonix.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/gambit.webp" width="100%" alt="Partida de ajedrez en Neon Gambit" />
+      <p>Ajedrez contra la máquina con estética cyberpunk y cinco niveles de dificultad, en un único fichero.</p>
+    </td>
+  </tr>
+</table>
