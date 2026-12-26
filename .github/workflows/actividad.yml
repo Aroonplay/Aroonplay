@@ -14,7 +14,7 @@ jobs:
     env:
       GITHUB_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: node actividad/datos.mjs "$GITHUB_REPOSITORY_OWNER" "$RUNNER_TEMP/datos.json"
       # La imagen vive en su propia rama con un solo commit, para no llenar el historial.
       - name: Publicar la imagen
