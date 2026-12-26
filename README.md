@@ -60,3 +60,10 @@ Presentación interactiva de una promoción inmobiliaria ficticia en Valencia. P
     </td>
   </tr>
 </table>
+
+## Actividad
+
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Aroonplay/Aroonplay/actividad/actividad-movil.svg" />
+  <img src="https://raw.githubusercontent.com/Aroonplay/Aroonplay/actividad/actividad.svg" width="100%" alt="Ciudad isométrica en la que cada edificio es un día de trabajo" />
+</picture>

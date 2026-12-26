@@ -1,0 +1,31 @@
+name: Actividad
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency: actividad
+jobs:
+  dibujar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: node actividad/datos.mjs "$GITHUB_REPOSITORY_OWNER" "$RUNNER_TEMP/datos.json"
+      # La imagen vive en su propia rama con un solo commit, para no llenar el historial.
+      - name: Publicar la imagen
+        run: |
+          [ -f "$RUNNER_TEMP/datos.json" ] || exit 0
+          mkdir "$RUNNER_TEMP/salida"
+          node actividad/dibujar.mjs "$RUNNER_TEMP/datos.json" "$RUNNER_TEMP/salida"
+          cd "$RUNNER_TEMP/salida"
+          git init -q -b actividad
+          git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Actividad al día"
+          git push -qf "https://x-access-token:$GITHUB_TOKEN@github.com/$GITHUB_REPOSITORY.git" actividad
+      # GitHub apaga las tareas programadas tras 60 días sin cambios. Esto reinicia la cuenta.
+      - run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/actividad.yml/enable"
