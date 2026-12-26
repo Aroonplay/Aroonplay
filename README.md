@@ -41,12 +41,12 @@ Presentación interactiva de una promoción inmobiliaria ficticia en Valencia. P
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <picture>
+      <a href="https://aroonplay.github.io/neon-gambit/"><picture>
         <source media="(prefers-reduced-motion: reduce)" srcset="assets/gambit-fija.webp" />
         <img src="assets/gambit.webp" width="100%" alt="Apertura de una partida de ajedrez en Neon Gambit" />
-      </picture>
+      </picture></a>
       <h3>Neon Gambit</h3>
-      <p>Ajedrez contra la máquina con estética cyberpunk y cinco niveles de dificultad, en un único fichero.</p>
+      <p>Ajedrez contra la máquina con estética cyberpunk y cinco niveles de dificultad, en un único fichero. <a href="https://aroonplay.github.io/neon-gambit/"><strong>Jugar</strong></a> · <a href="https://github.com/Aroonplay/neon-gambit">Código</a></p>
       <p><code>JavaScript</code> <code>CSS</code></p>
     </td>
     <td width="50%" valign="top">
