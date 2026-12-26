@@ -18,6 +18,17 @@ Presentación interactiva de una promoción inmobiliaria ficticia en Valencia. P
 
 `Blender` `Three.js` `Vite`
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/agroativa-fija.webp" />
+  <img src="assets/agroativa.webp" width="100%" alt="Cinco capítulos de agroATIVA: portada con bloque de tierra y trigo, mezcla de productos, etiqueta en saco 3D, documentación y marcado CE" />
+</picture>
+
+### agroATIVA
+
+Herramienta para preparar expedientes de marcado CE de fertilizantes según el Reglamento (UE) 2019/1009. Incluye clasificación, verificación de límites de laboratorio, vista previa de la etiqueta sobre un saco 3D y generación de documentos.
+
+`Django` `Blender` `Three.js`
+
 <table>
   <tr>
     <td width="50%" valign="top">
