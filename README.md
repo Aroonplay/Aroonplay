@@ -4,7 +4,7 @@
 
 <img src="assets/portrait.svg" width="300" align="right" alt="Retrato de Aaron en ASCII" />
 
-## Sobre mí
+### Sobre mí
 
 Estudiante de EDEM. Me interesa la inteligencia artificial aplicada a problemas reales, y la pongo a prueba construyendo mis propias herramientas.
 
