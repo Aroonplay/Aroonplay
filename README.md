@@ -1,42 +1,62 @@
-<p align="center">
-  <img src="assets/wordmark.svg" width="100%" alt="Aaron, en letras 3D de ASCII" />
-</p>
-
-<img src="assets/portrait.svg" width="300" align="right" alt="Retrato de Aaron en ASCII" />
-
-### Sobre mí
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/cabecera-movil.svg" />
+  <img src="assets/cabecera.svg" width="100%" alt="Aaron. Desarrollo web y 3D, inteligencia artificial aplicada. EDEM, Valencia." />
+</picture>
 
 Estudiante de EDEM. Me interesa la inteligencia artificial aplicada a problemas reales, y la pongo a prueba construyendo mis propias herramientas.
 
-**Áreas de trabajo**<br />
-Desarrollo web y 3D, aplicaciones con IA y automatización.
-
-**Herramientas**<br />
-Claude Code, Node.js, PowerShell, Three.js, Blender y Ollama.
-
-<br clear="right" />
-
 ## Proyectos
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aurea-fija.webp" />
+  <img src="assets/aurea.webp" width="100%" alt="La fachada de Aurea pasa del día a la noche" />
+</picture>
+
+### Aurea
+
+Presentación interactiva de una promoción inmobiliaria ficticia en Valencia. Permite recorrer el edificio, elegir vivienda y consultar el sol que recibe a lo largo del año, antes de que exista.
+
+`Blender` `Three.js` `Vite`
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/aurea.webp" width="100%" alt="Edificio de Aurea de noche, imagen generada en Blender" />
-      <p>Presentación interactiva de una promoción inmobiliaria ficticia en Valencia, con visita al edificio, selección de vivienda y estudio solar.</p>
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="assets/cuchara-fija.webp" />
+        <img src="assets/cuchara.webp" width="100%" alt="Tres pantallas de Cuchara: análisis de la foto, resultado y resumen del día" />
+      </picture>
+      <h3>Cuchara</h3>
+      <p>Aplicación que estima calorías y nutrientes a partir de una foto del plato, con su margen de error, y propone recetas con lo que hay en la nevera.</p>
+      <p><code>Node.js</code> <code>JavaScript</code> <code>IA</code></p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/cuchara.webp" width="100%" alt="Pantalla de inicio de Cuchara" />
-      <p>Aplicación que estima calorías y nutrientes a partir de una foto del plato, y propone recetas con lo que hay en la nevera.</p>
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="assets/rocket-fija.webp" />
+        <img src="assets/rocket.webp" width="100%" alt="Un coche atraviesa siete aros en el campo 3D de Mi rango" />
+      </picture>
+      <h3>Mi rango</h3>
+      <p>Entrenador de Rocket League en el navegador, con campo 3D y circuitos de práctica. Proyecto independiente, sin relación con Epic Games ni Psyonix.</p>
+      <p><code>Three.js</code> <code>Node.js</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/rocket.webp" width="100%" alt="Circuito de aros en el campo 3D de Mi rango" />
-      <p>Entrenador de Rocket League en el navegador, con campo 3D y circuitos de práctica. Proyecto independiente, sin relación con Epic Games ni Psyonix.</p>
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="assets/gambit-fija.webp" />
+        <img src="assets/gambit.webp" width="100%" alt="Apertura de una partida de ajedrez en Neon Gambit" />
+      </picture>
+      <h3>Neon Gambit</h3>
+      <p>Ajedrez contra la máquina con estética cyberpunk y cinco niveles de dificultad, en un único fichero.</p>
+      <p><code>JavaScript</code> <code>CSS</code></p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/gambit.webp" width="100%" alt="Partida de ajedrez en Neon Gambit" />
-      <p>Ajedrez contra la máquina con estética cyberpunk y cinco niveles de dificultad, en un único fichero.</p>
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="assets/teclado-fija.webp" />
+        <img src="assets/teclado.webp" width="100%" alt="Las teclas de un teclado numérico cambian de disposición" />
+      </picture>
+      <h3>El teclado al revés</h3>
+      <p>Corto de animación 3D que explica por qué el teclado del teléfono y el de la calculadora tienen los números en orden distinto.</p>
+      <p><code>Blender</code> <code>Python</code></p>
     </td>
   </tr>
 </table>
